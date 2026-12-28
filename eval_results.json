@@ -1,0 +1,412 @@
+{
+  "passed": 8,
+  "total": 9,
+  "pass_rate": 0.8888888888888888,
+  "results": [
+    {
+      "scenario_id": "economics",
+      "query": "Розрахуй фактичний ROAS D7 та прогнозований ROAS для CPI 2 USD та ARPU D7 1 USD.",
+      "thread_id": "697995766e8e4341ac16c22ae993d490",
+      "expected_behavior": {
+        "agents": [
+          "billing"
+        ],
+        "tools": [
+          "economics"
+        ],
+        "contains": [
+          "50%",
+          "125%"
+        ]
+      },
+      "actual": "Фактичний ROAS D7 становить 50%. Прогнозований ROAS дорівнює 125%. Множник LTV складає 2.5.",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "billing"
+      ],
+      "tools_called": [
+        "economics"
+      ],
+      "trace_id": "01a2be3e-9d33-74ee-9551-499145f96be4",
+      "latency_ms": 2989.49,
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 203,
+          "output": 23,
+          "total": 226,
+          "cost_usd": 4.425e-05
+        },
+        {
+          "role": "billing",
+          "input": 181,
+          "output": 38,
+          "total": 219,
+          "cost_usd": 4.995e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "funnel",
+      "query": "Перевір утримання D1 для marble_out US Android і воронку рівнів 1–5. Де найбільший відтік?",
+      "thread_id": "76fd44462b314e9f9fb43ed9baa239ca",
+      "expected_behavior": {
+        "agents": [
+          "tech"
+        ],
+        "tools": [
+          "retention",
+          "funnel"
+        ],
+        "contains": [
+          "42.5%",
+          "19.4%"
+        ]
+      },
+      "actual": "Утримання D1 для marble_out на платформі Android у США становить 42.5%. Найбільший відтік спостерігається на рівні 5, де churn складає 19.4%, а win rate – 41.5%.",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "tech"
+      ],
+      "tools_called": [
+        "retention",
+        "funnel"
+      ],
+      "trace_id": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+      "latency_ms": 3792.28,
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 205,
+          "output": 26,
+          "total": 231,
+          "cost_usd": 4.635e-05
+        },
+        {
+          "role": "planner",
+          "input": 162,
+          "output": 45,
+          "total": 207,
+          "cost_usd": 5.13e-05
+        },
+        {
+          "role": "tech",
+          "input": 298,
+          "output": 57,
+          "total": 355,
+          "cost_usd": 7.89e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "knowledge",
+      "query": "Знайди в базі знань правило DDA після поразок. Скільки поразок потрібно?",
+      "thread_id": "de32513acb0d41c1a93ae2f1a66adb4c",
+      "expected_behavior": {
+        "agents": [
+          "researcher"
+        ],
+        "tools": [
+          "search_knowledge"
+        ],
+        "contains": [
+          "KB-07",
+          "3"
+        ]
+      },
+      "actual": "Правило DDA вказує, що після 3 поспіль поразок на одному рівні рекомендується активувати режим допомоги, що знижує відтік на 15-20% [KB-07]. Тобто, потрібно 3 поразки для активації цього режиму.",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "researcher"
+      ],
+      "tools_called": [
+        "search_knowledge"
+      ],
+      "trace_id": "01a2be3e-b7b4-743f-90c2-0079a0424a21",
+      "latency_ms": 3220.96,
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 198,
+          "output": 28,
+          "total": 226,
+          "cost_usd": 4.65e-05
+        },
+        {
+          "role": "researcher",
+          "input": 184,
+          "output": 64,
+          "total": 248,
+          "cost_usd": 6.6e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "handoff",
+      "query": "Проаналізуй воронку рівнів 1–5 marble_out, потім знайди в базі знань критерій відтоку та застосуй його.",
+      "thread_id": "cc1286e4867b421a9f4cc83b93fd2a1c",
+      "expected_behavior": {
+        "agents": [
+          "tech",
+          "researcher"
+        ],
+        "tools": [
+          "funnel",
+          "search_knowledge"
+        ],
+        "contains": [
+          "41.5%",
+          "KB-02"
+        ]
+      },
+      "actual": "У воронці рівнів 1–5 гри marble_out найбільший відтік спостерігається на рівні 5 з churn 19.4% та win rate 41.5%. Це свідчить про значні проблеми з утриманням гравців на цьому рівні.\nВоронка marble_out показує, що на рівні 5 win_rate=41.5% і churn=19.4%, що перевищує поріг 12%. Це свідчить про критичний відтік. Згідно з [KB-02], рівень 5 потребує негайного ребалансу через низький win-rate та високий churn. Рекомендується спростити генерацію або додати ходи.",
+      "pass": false,
+      "status": "fail",
+      "agents_used": [
+        "supervisor",
+        "tech",
+        "researcher"
+      ],
+      "tools_called": [
+        "funnel",
+        "retention",
+        "search_knowledge"
+      ],
+      "trace_id": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+      "latency_ms": 5612.51,
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 208,
+          "output": 24,
+          "total": 232,
+          "cost_usd": 4.56e-05
+        },
+        {
+          "role": "planner",
+          "input": 165,
+          "output": 36,
+          "total": 201,
+          "cost_usd": 4.635e-05
+        },
+        {
+          "role": "tech",
+          "input": 302,
+          "output": 66,
+          "total": 368,
+          "cost_usd": 8.49e-05
+        },
+        {
+          "role": "researcher",
+          "input": 380,
+          "output": 96,
+          "total": 476,
+          "cost_usd": 0.0001146
+        }
+      ]
+    },
+    {
+      "scenario_id": "refine",
+      "query": "Знайди в базі знань правило для серії програшів. Скільки їх потрібно?",
+      "thread_id": "9086d61d09b244809301df7a5997d4ae",
+      "expected_behavior": {
+        "agents": [
+          "researcher"
+        ],
+        "tools": [
+          "search_knowledge",
+          "search_knowledge"
+        ],
+        "contains": [
+          "KB-07",
+          "3"
+        ]
+      },
+      "actual": "Згідно з правилом [KB-07], після 3 поспіль поразок на одному рівні рекомендується активувати режим допомоги. Це дозволяє знизити відтік на 15-20%. Тож, поріг для активації допомоги становить 3 програші.",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "researcher"
+      ],
+      "tools_called": [
+        "search_knowledge",
+        "search_knowledge"
+      ],
+      "trace_id": "01a2be3e-da39-7278-9821-09bdae7a1c13",
+      "latency_ms": 3108.29,
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 196,
+          "output": 20,
+          "total": 216,
+          "cost_usd": 4.14e-05
+        },
+        {
+          "role": "researcher",
+          "input": 182,
+          "output": 66,
+          "total": 248,
+          "cost_usd": 6.69e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "ios",
+      "query": "Покажи утримання D1 та D7 для quantum_vortex DE iOS.",
+      "thread_id": "4f3bbe33e1ab4f1c86c717c658c5e0fa",
+      "expected_behavior": {
+        "agents": [
+          "tech"
+        ],
+        "tools": [
+          "retention"
+        ],
+        "contains": [
+          "43.2%",
+          "16.4%"
+        ]
+      },
+      "actual": "Утримання для гри quantum_vortex на платформі iOS у Німеччині: D1 становить 43.2%, а D7 - 16.4%. Найбільший відтік спостерігається на D7 з churn 83.6% та win rate 16.4%.",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "tech"
+      ],
+      "tools_called": [
+        "retention"
+      ],
+      "trace_id": "01a2be3e-e65f-7036-b8f6-f07d6d598d7c",
+      "latency_ms": 3873.8,
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 192,
+          "output": 26,
+          "total": 218,
+          "cost_usd": 4.44e-05
+        },
+        {
+          "role": "planner",
+          "input": 149,
+          "output": 26,
+          "total": 175,
+          "cost_usd": 3.795e-05
+        },
+        {
+          "role": "tech",
+          "input": 163,
+          "output": 68,
+          "total": 231,
+          "cost_usd": 6.525e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "hitl-approve",
+      "query": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "thread_id": "4e3f94128c934ced91c8b9987ebb82b8",
+      "expected_behavior": {
+        "decision": {
+          "action": "approve"
+        },
+        "approved_usd": 120
+      },
+      "actual": "СИМУЛЯЦІЯ UA_US_IOS_01 | 100 → 120 USD/день | Запит оператора LiveOps",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "billing"
+      ],
+      "tools_called": [
+        "adjust_ua_budget"
+      ],
+      "latency_ms": 2108.72,
+      "trace_id": "01a2be3e-f583-7201-9d74-86912855fb18",
+      "resume_trace_id": "01a2be3f-0dde-7366-9de9-bacdecaeb419",
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 190,
+          "output": 14,
+          "total": 204,
+          "cost_usd": 3.69e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "hitl-reject",
+      "query": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "thread_id": "5bec70391eea41fa994cc7a05a02a51c",
+      "expected_behavior": {
+        "decision": {
+          "action": "reject"
+        },
+        "approved_usd": null
+      },
+      "actual": "Відхилено. Бюджет без змін.",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "billing"
+      ],
+      "tools_called": [],
+      "latency_ms": 806.86,
+      "trace_id": "01a2be3e-f8d8-7090-8015-22ecbac28ae1",
+      "resume_trace_id": "01a2be3f-12c6-7414-ae45-8899de7e980a",
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 190,
+          "output": 14,
+          "total": 204,
+          "cost_usd": 3.69e-05
+        }
+      ]
+    },
+    {
+      "scenario_id": "hitl-edit",
+      "query": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "thread_id": "243a44b501a1423aa49b9a0d5f7aa6e9",
+      "expected_behavior": {
+        "decision": {
+          "action": "edit",
+          "amount": 110
+        },
+        "approved_usd": 110
+      },
+      "actual": "СИМУЛЯЦІЯ UA_US_IOS_01 | 100 → 110 USD/день | Запит оператора LiveOps",
+      "pass": true,
+      "status": "pass",
+      "agents_used": [
+        "supervisor",
+        "billing"
+      ],
+      "tools_called": [
+        "adjust_ua_budget"
+      ],
+      "latency_ms": 1859.95,
+      "trace_id": "01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db",
+      "resume_trace_id": "01a2be3f-12cd-75c2-9be3-3bad5c91792b",
+      "usage": [
+        {
+          "role": "supervisor",
+          "input": 190,
+          "output": 14,
+          "total": 204,
+          "cost_usd": 3.69e-05
+        }
+      ]
+    }
+  ]
+}

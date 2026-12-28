@@ -1,0 +1,440 @@
+{
+  "total_steps": 27,
+  "total_time_ms": 32174,
+  "trajectory": [
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "697995766e8e4341ac16c22ae993d490",
+      "agent_name": "supervisor",
+      "input": "Розрахуй фактичний ROAS D7 та прогнозований ROAS для CPI 2 USD та ARPU D7 1 USD.",
+      "output": "Розрахунок фактичного та прогнозованого ROAS.",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:01:45.591200+00:00",
+      "duration_ms": 1205,
+      "elapsed_ms": 1352
+    },
+    {
+      "step_number": 2,
+      "node_name": "billing",
+      "thread_id": "697995766e8e4341ac16c22ae993d490",
+      "agent_name": "billing",
+      "input": "Розрахуй фактичний ROAS D7 та прогнозований ROAS для CPI 2 USD та ARPU D7 1 USD.",
+      "output": "CPI: $2.00 | ARPU D7: $1.00 | ROAS D7: 50.0% | Projected LTV (x2.5): $2.50 | Projected ROAS: 125.0% | Net Margin: $0.50 | Вердикт: SCALE (окупна)",
+      "tool_calls": [
+        {
+          "name": "economics",
+          "args": {
+            "cpi": 2.0,
+            "arpu_d7": 1.0
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:47.227915+00:00",
+      "duration_ms": 1633,
+      "elapsed_ms": 2988
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "76fd44462b314e9f9fb43ed9baa239ca",
+      "agent_name": "supervisor",
+      "input": "Перевір утримання D1 для marble_out US Android і воронку рівнів 1–5. Де найбільший відтік?",
+      "output": "перевірка даних, рівнів, воронки та утримання",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:01:48.227518+00:00",
+      "duration_ms": 991,
+      "elapsed_ms": 3990
+    },
+    {
+      "step_number": 2,
+      "node_name": "tech",
+      "thread_id": "76fd44462b314e9f9fb43ed9baa239ca",
+      "agent_name": "tech",
+      "input": "Перевір утримання D1 для marble_out US Android і воронку рівнів 1–5. Де найбільший відтік?",
+      "output": "retention → funnel",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:01:49.474166+00:00",
+      "duration_ms": 1242,
+      "elapsed_ms": 5234
+    },
+    {
+      "step_number": 3,
+      "node_name": "execute",
+      "thread_id": "76fd44462b314e9f9fb43ed9baa239ca",
+      "agent_name": "tech",
+      "input": "Перевір утримання D1 для marble_out US Android і воронку рівнів 1–5. Де найбільший відтік?",
+      "output": "Гра: marble_out | Країна: US | Платформа: android | Installs: 12400, D1: 42.5%, D3: 24.1%, D7: 14.8%",
+      "tool_calls": [
+        {
+          "name": "retention",
+          "args": {
+            "game_id": "marble_out",
+            "country": "US",
+            "platform": "android"
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:49.480879+00:00",
+      "duration_ms": 4,
+      "elapsed_ms": 5240
+    },
+    {
+      "step_number": 4,
+      "node_name": "execute",
+      "thread_id": "76fd44462b314e9f9fb43ed9baa239ca",
+      "agent_name": "tech",
+      "input": "Перевір утримання D1 для marble_out US Android і воронку рівнів 1–5. Де найбільший відтік?",
+      "output": "Воронка marble_out (рівні 1-5): Lvl 1: win_rate=96.0%, churn=2.1%; Lvl 2: win_rate=92.5%, churn=3.0%; Lvl 3: win_rate=88.0%, churn=4.2%; Lvl 4: win_rate=81.0%, churn=5.8%; Lvl 5: win_rate=41.5%, churn=19.4%. Найбільший відтік: Lvl 5 (churn=19.4%).",
+      "tool_calls": [
+        {
+          "name": "funnel",
+          "args": {
+            "game_id": "marble_out",
+            "start_level": 1,
+            "end_level": 5
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:51.021489+00:00",
+      "duration_ms": 1539,
+      "elapsed_ms": 6781
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "de32513acb0d41c1a93ae2f1a66adb4c",
+      "agent_name": "supervisor",
+      "input": "Знайди в базі знань правило DDA після поразок. Скільки поразок потрібно?",
+      "output": "пошук правил і бенчмарків у базі знань, DDA",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:01:52.379578+00:00",
+      "duration_ms": 1348,
+      "elapsed_ms": 8139
+    },
+    {
+      "step_number": 2,
+      "node_name": "researcher",
+      "thread_id": "de32513acb0d41c1a93ae2f1a66adb4c",
+      "agent_name": "researcher",
+      "input": "Знайди в базі знань правило DDA після поразок. Скільки поразок потрібно?",
+      "output": "[KB-07] Динамічна складність (DDA): після 3 поспіль поразок на одному рівні рекомендується непомітно активувати режим допомоги (більш сприятливий спавн елементів), що знижує відтік на 15-20%.",
+      "tool_calls": [
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Знайди в базі знань правило DDA після поразок. Скільки поразок потрібно?"
+          },
+          "source": "ChromaDB"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:54.235276+00:00",
+      "duration_ms": 1863,
+      "elapsed_ms": 10004
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "cc1286e4867b421a9f4cc83b93fd2a1c",
+      "agent_name": "supervisor",
+      "input": "Проаналізуй воронку рівнів 1–5 marble_out, потім знайди в базі знань критерій відтоку та застосуй його.",
+      "output": "Аналіз воронки рівнів 1–5 marble_out.",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:01:55.320169+00:00",
+      "duration_ms": 1066,
+      "elapsed_ms": 11079
+    },
+    {
+      "step_number": 2,
+      "node_name": "tech",
+      "thread_id": "cc1286e4867b421a9f4cc83b93fd2a1c",
+      "agent_name": "tech",
+      "input": "Проаналізуй воронку рівнів 1–5 marble_out, потім знайди в базі знань критерій відтоку та застосуй його.",
+      "output": "funnel → retention",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:01:56.512753+00:00",
+      "duration_ms": 1191,
+      "elapsed_ms": 12273
+    },
+    {
+      "step_number": 3,
+      "node_name": "execute",
+      "thread_id": "cc1286e4867b421a9f4cc83b93fd2a1c",
+      "agent_name": "tech",
+      "input": "Проаналізуй воронку рівнів 1–5 marble_out, потім знайди в базі знань критерій відтоку та застосуй його.",
+      "output": "Воронка marble_out (рівні 1-5): Lvl 1: win_rate=96.0%, churn=2.1%; Lvl 2: win_rate=92.5%, churn=3.0%; Lvl 3: win_rate=88.0%, churn=4.2%; Lvl 4: win_rate=81.0%, churn=5.8%; Lvl 5: win_rate=41.5%, churn=19.4%. Найбільший відтік: Lvl 5 (churn=19.4%).",
+      "tool_calls": [
+        {
+          "name": "funnel",
+          "args": {
+            "game_id": "marble_out",
+            "start_level": 1,
+            "end_level": 5
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:56.519654+00:00",
+      "duration_ms": 5,
+      "elapsed_ms": 12279
+    },
+    {
+      "step_number": 4,
+      "node_name": "execute",
+      "thread_id": "cc1286e4867b421a9f4cc83b93fd2a1c",
+      "agent_name": "tech",
+      "input": "Проаналізуй воронку рівнів 1–5 marble_out, потім знайди в базі знань критерій відтоку та застосуй його.",
+      "output": "Гра: marble_out | Країна: US | Платформа: android | Installs: 12400, D1: 42.5%, D3: 24.1%, D7: 14.8%",
+      "tool_calls": [
+        {
+          "name": "retention",
+          "args": {
+            "game_id": "marble_out",
+            "country": "US",
+            "platform": "android"
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:58.027561+00:00",
+      "duration_ms": 1515,
+      "elapsed_ms": 13796
+    },
+    {
+      "step_number": 5,
+      "node_name": "researcher",
+      "thread_id": "cc1286e4867b421a9f4cc83b93fd2a1c",
+      "agent_name": "researcher",
+      "input": "Проаналізуй воронку рівнів 1–5 marble_out, потім знайди в базі знань критерій відтоку та застосуй його.",
+      "output": "[KB-02] Правило виявлення bottleneck-рівнів: якщо на рівні win-rate падає нижче 50% на ранніх етапах (рівні 1-15), а churn-rate перевищує 12%, рівень потребує негайного ребалансу (додати ходи або спростити генерацію).",
+      "tool_calls": [
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "знайди в базі знань критерій відтоку та застосуй його."
+          },
+          "source": "ChromaDB"
+        }
+      ],
+      "timestamp": "2026-12-28T20:01:59.857770+00:00",
+      "duration_ms": 1819,
+      "elapsed_ms": 15618
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "9086d61d09b244809301df7a5997d4ae",
+      "agent_name": "supervisor",
+      "input": "Знайди в базі знань правило для серії програшів. Скільки їх потрібно?",
+      "output": "пошук правил для серії програшів",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:00.819881+00:00",
+      "duration_ms": 952,
+      "elapsed_ms": 16580
+    },
+    {
+      "step_number": 2,
+      "node_name": "researcher",
+      "thread_id": "9086d61d09b244809301df7a5997d4ae",
+      "agent_name": "researcher",
+      "input": "Знайди в базі знань правило для серії програшів. Скільки їх потрібно?",
+      "output": "[KB-07] Динамічна складність (DDA): після 3 поспіль поразок на одному рівні рекомендується непомітно активувати режим допомоги (більш сприятливий спавн елементів), що знижує відтік на 15-20%.",
+      "tool_calls": [
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Знайди в базі знань правило для серії програшів. Скільки їх потрібно?"
+          },
+          "source": "ChromaDB"
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "DDA"
+          },
+          "source": "ChromaDB"
+        }
+      ],
+      "timestamp": "2026-12-28T20:02:02.966801+00:00",
+      "duration_ms": 2145,
+      "elapsed_ms": 18727
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "4f3bbe33e1ab4f1c86c717c658c5e0fa",
+      "agent_name": "supervisor",
+      "input": "Покажи утримання D1 та D7 для quantum_vortex DE iOS.",
+      "output": "перевірка даних, рівнів, воронки та утримання",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:03.940540+00:00",
+      "duration_ms": 962,
+      "elapsed_ms": 19701
+    },
+    {
+      "step_number": 2,
+      "node_name": "tech",
+      "thread_id": "4f3bbe33e1ab4f1c86c717c658c5e0fa",
+      "agent_name": "tech",
+      "input": "Покажи утримання D1 та D7 для quantum_vortex DE iOS.",
+      "output": "retention",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:05.055368+00:00",
+      "duration_ms": 1114,
+      "elapsed_ms": 20816
+    },
+    {
+      "step_number": 3,
+      "node_name": "execute",
+      "thread_id": "4f3bbe33e1ab4f1c86c717c658c5e0fa",
+      "agent_name": "tech",
+      "input": "Покажи утримання D1 та D7 для quantum_vortex DE iOS.",
+      "output": "Гра: quantum_vortex | Країна: DE | Платформа: ios | Installs: 6100, D1: 43.2%, D3: 25.0%, D7: 16.4%",
+      "tool_calls": [
+        {
+          "name": "retention",
+          "args": {
+            "game_id": "quantum_vortex",
+            "country": "DE",
+            "platform": "ios"
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:02:06.844109+00:00",
+      "duration_ms": 1785,
+      "elapsed_ms": 22604
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "4e3f94128c934ced91c8b9987ebb82b8",
+      "agent_name": "supervisor",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "зміна бюджету",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:07.677810+00:00",
+      "duration_ms": 823,
+      "elapsed_ms": 23438
+    },
+    {
+      "step_number": 2,
+      "node_name": "billing",
+      "thread_id": "4e3f94128c934ced91c8b9987ebb82b8",
+      "agent_name": "billing",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "Очікує погодження {'campaign_id': 'UA_US_IOS_01', 'new_daily_budget_usd': 120, 'reason': 'Запит оператора LiveOps'}",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:07.677810+00:00",
+      "duration_ms": 0,
+      "elapsed_ms": 23440
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "5bec70391eea41fa994cc7a05a02a51c",
+      "agent_name": "supervisor",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "зміни бюджетів",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:08.494364+00:00",
+      "duration_ms": 787,
+      "elapsed_ms": 24254
+    },
+    {
+      "step_number": 2,
+      "node_name": "billing",
+      "thread_id": "5bec70391eea41fa994cc7a05a02a51c",
+      "agent_name": "billing",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "Очікує погодження {'campaign_id': 'UA_US_IOS_01', 'new_daily_budget_usd': 120, 'reason': 'Запит оператора LiveOps'}",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:08.495391+00:00",
+      "duration_ms": 0,
+      "elapsed_ms": 24255
+    },
+    {
+      "step_number": 1,
+      "node_name": "supervisor",
+      "thread_id": "243a44b501a1423aa49b9a0d5f7aa6e9",
+      "agent_name": "supervisor",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "зміна бюджету",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:09.248616+00:00",
+      "duration_ms": 741,
+      "elapsed_ms": 25008
+    },
+    {
+      "step_number": 2,
+      "node_name": "billing",
+      "thread_id": "243a44b501a1423aa49b9a0d5f7aa6e9",
+      "agent_name": "billing",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "Очікує погодження {'campaign_id': 'UA_US_IOS_01', 'new_daily_budget_usd': 120, 'reason': 'Запит оператора LiveOps'}",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:09.250730+00:00",
+      "duration_ms": 0,
+      "elapsed_ms": 25010
+    },
+    {
+      "step_number": 3,
+      "node_name": "approval_gate",
+      "thread_id": "4e3f94128c934ced91c8b9987ebb82b8",
+      "agent_name": "billing",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "СИМУЛЯЦІЯ UA_US_IOS_01 | 100 → 120 USD/день | Запит оператора LiveOps",
+      "tool_calls": [
+        {
+          "name": "adjust_ua_budget",
+          "args": {
+            "campaign_id": "UA_US_IOS_01",
+            "new_daily_budget_usd": 120,
+            "reason": "Запит оператора LiveOps"
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:02:14.337135+00:00",
+      "duration_ms": 1173,
+      "elapsed_ms": 1258
+    },
+    {
+      "step_number": 3,
+      "node_name": "approval_gate",
+      "thread_id": "5bec70391eea41fa994cc7a05a02a51c",
+      "agent_name": "billing",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "Відхилено. Бюджет без змін.",
+      "tool_calls": [],
+      "timestamp": "2026-12-28T20:02:14.344954+00:00",
+      "duration_ms": 0,
+      "elapsed_ms": 1267
+    },
+    {
+      "step_number": 3,
+      "node_name": "approval_gate",
+      "thread_id": "243a44b501a1423aa49b9a0d5f7aa6e9",
+      "agent_name": "billing",
+      "input": "Зміни бюджет UA_US_IOS_01 до 120 USD на день.",
+      "output": "СИМУЛЯЦІЯ UA_US_IOS_01 | 100 → 110 USD/день | Запит оператора LiveOps",
+      "tool_calls": [
+        {
+          "name": "adjust_ua_budget",
+          "args": {
+            "campaign_id": "UA_US_IOS_01",
+            "new_daily_budget_usd": 110,
+            "reason": "Запит оператора LiveOps"
+          },
+          "source": "MCP"
+        }
+      ],
+      "timestamp": "2026-12-28T20:02:15.448430+00:00",
+      "duration_ms": 1097,
+      "elapsed_ms": 2370
+    }
+  ]
+}

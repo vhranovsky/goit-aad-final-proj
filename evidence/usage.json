@@ -1,0 +1,6 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "calls": 26,
+  "tokens": 6412,
+  "cost_usd": 0.00143115
+}

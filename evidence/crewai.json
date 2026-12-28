@@ -1,0 +1,104 @@
+[
+  {
+    "scenario_id": "economics",
+    "passed": true,
+    "query": "Розрахуй фактичний ROAS D7 та прогнозований ROAS для CPI 2 USD та ARPU D7 1 USD.",
+    "role": "billing",
+    "tools": [
+      "economics"
+    ],
+    "observations": [
+      "CPI: $2.00 | ARPU D7: $1.00 | ROAS D7: 50.0% | Projected LTV (x2.5): $2.50 | Projected ROAS: 125.0% | Net Margin: $0.50 | Вердикт: SCALE (окупна)"
+    ],
+    "actual": "Фактичний ROAS D7 становить 50%. Прогнозований ROAS дорівнює 125%. Множник LTV складає 2.5. Вердикт - SCALE (окупна).",
+    "trace_id": "01a2be3f-2457-7035-a5d3-3d0b852d16d6",
+    "latency_ms": 4980.18,
+    "usage": [
+      {
+        "role": "supervisor",
+        "input": 203,
+        "output": 23,
+        "total": 226,
+        "cost_usd": 4.425e-05
+      },
+      {
+        "role": "billing",
+        "input": 181,
+        "output": 47,
+        "total": 228,
+        "cost_usd": 5.535e-05
+      }
+    ]
+  },
+  {
+    "scenario_id": "funnel",
+    "passed": true,
+    "query": "Перевір утримання D1 для marble_out US Android і воронку рівнів 1–5. Де найбільший відтік?",
+    "role": "tech",
+    "tools": [
+      "retention",
+      "funnel"
+    ],
+    "observations": [
+      "Гра: marble_out | Країна: US | Платформа: android | Installs: 12400, D1: 42.5%, D3: 24.1%, D7: 14.8%",
+      "Воронка marble_out (рівні 1-5): Lvl 1: win_rate=96.0%, churn=2.1%; Lvl 2: win_rate=92.5%, churn=3.0%; Lvl 3: win_rate=88.0%, churn=4.2%; Lvl 4: win_rate=81.0%, churn=5.8%; Lvl 5: win_rate=41.5%, churn=19.4%. Найбільший відтік: Lvl 5 (churn=19.4%)."
+    ],
+    "actual": "Утримання D1 для marble_out на платформі Android у США становить 42.5%. Найбільший відтік спостерігається на рівні 5, де churn складає 19.4%, а win rate – 41.5%.",
+    "trace_id": "01a2be3f-37cc-746b-8b92-338a9f7f84a6",
+    "latency_ms": 7265.4,
+    "usage": [
+      {
+        "role": "supervisor",
+        "input": 205,
+        "output": 26,
+        "total": 231,
+        "cost_usd": 4.635e-05
+      },
+      {
+        "role": "planner",
+        "input": 162,
+        "output": 45,
+        "total": 207,
+        "cost_usd": 5.13e-05
+      },
+      {
+        "role": "tech",
+        "input": 298,
+        "output": 57,
+        "total": 355,
+        "cost_usd": 7.89e-05
+      }
+    ]
+  },
+  {
+    "scenario_id": "knowledge",
+    "passed": true,
+    "query": "Знайди в базі знань правило DDA після поразок. Скільки поразок потрібно?",
+    "role": "researcher",
+    "tools": [
+      "search_knowledge"
+    ],
+    "observations": [
+      "[KB-07] Динамічна складність (DDA): після 3 поспіль поразок на одному рівні рекомендується непомітно активувати режим допомоги (більш сприятливий спавн елементів), що знижує відтік на 15-20%."
+    ],
+    "actual": "Правило DDA вказує, що після 3 поспіль поразок на одному рівні рекомендується активувати режим допомоги. Це дозволяє знизити відтік на 15-20%. Таким чином, потрібно 3 поразки для активації допомоги. [KB-07]",
+    "trace_id": "01a2be3f-542e-7288-9afa-07ef3cbc7dbf",
+    "latency_ms": 2611.28,
+    "usage": [
+      {
+        "role": "supervisor",
+        "input": 198,
+        "output": 28,
+        "total": 226,
+        "cost_usd": 4.65e-05
+      },
+      {
+        "role": "researcher",
+        "input": 184,
+        "output": 66,
+        "total": 250,
+        "cost_usd": 6.72e-05
+      }
+    ]
+  }
+]

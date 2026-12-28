@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.0, pytest-9.2.0, pluggy-1.7.0 -- python.exe
+rootdir: .
+configfile: pytest.ini
+testpaths: .
+plugins: anyio-4.16.0, huggingface_hub-2.8.0, langsmith-0.18.3, platformdirs-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 11 items
+
+test_mcp_server.py::test_catalog PASSED                                  [  9%]
+test_mcp_server.py::test_resources PASSED                                [ 18%]
+test_mcp_server.py::test_prompt PASSED                                   [ 27%]
+test_mcp_server.py::test_retention PASSED                                [ 36%]
+test_mcp_server.py::test_funnel PASSED                                   [ 45%]
+test_mcp_server.py::test_economics PASSED                                [ 54%]
+test_mcp_server.py::test_search PASSED                                   [ 63%]
+test_mcp_server.py::test_reject[economics-args0] PASSED                  [ 72%]
+test_mcp_server.py::test_reject[retention-args1] PASSED                  [ 81%]
+test_mcp_server.py::test_reject[funnel-args2] PASSED                     [ 90%]
+test_mcp_server.py::test_reject[adjust_ua_budget-args3] PASSED           [100%]
+
+============================= 11 passed in 1.96s ==============================

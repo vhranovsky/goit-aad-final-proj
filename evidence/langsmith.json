@@ -1,0 +1,458 @@
+{
+  "economics": {
+    "trace_id": "01a2be3e-9d33-74ee-9551-499145f96be4",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-9d33-74ee-9551-499145f96be4?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "economics · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-9d33-74ee-9551-499145f96be4",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-9d33-74ee-9551-499145f96be4",
+        "id": "693e493d-a2b0-5455-a840-476e3f462299",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "billing / billing",
+        "type": "chain",
+        "parent": "01a2be3e-9d33-74ee-9551-499145f96be4",
+        "id": "a0a3504c-fd97-58f3-9b7c-0cccc22d0cd9",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "funnel": {
+    "trace_id": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "funnel · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+        "id": "bb69f511-faac-598f-a027-30228a77c929",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "tech / tech",
+        "type": "chain",
+        "parent": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+        "id": "30e42f51-8ca7-521c-b93f-f934ca09327d",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "execute / tech",
+        "type": "chain",
+        "parent": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+        "id": "45c8c201-5c8a-5939-9d9f-8373b226bb40",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "execute / tech",
+        "type": "chain",
+        "parent": "01a2be3e-a8e2-70fb-be37-9ed4a8bf93a8",
+        "id": "39fcf80a-bc25-5a08-9581-028b1bf40155",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "knowledge": {
+    "trace_id": "01a2be3e-b7b4-743f-90c2-0079a0424a21",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-b7b4-743f-90c2-0079a0424a21?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "knowledge · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-b7b4-743f-90c2-0079a0424a21",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-b7b4-743f-90c2-0079a0424a21",
+        "id": "46c83e27-6641-5705-a9e4-f197a7ec390e",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "researcher / researcher",
+        "type": "chain",
+        "parent": "01a2be3e-b7b4-743f-90c2-0079a0424a21",
+        "id": "bc2432bd-df8e-5946-ae1f-7c4a635abb0c",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "handoff": {
+    "trace_id": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-c44b-7448-a6da-6cddbe434cdf?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "handoff · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+        "id": "08ccfbdd-e986-5282-a711-ef987e57051e",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "tech / tech",
+        "type": "chain",
+        "parent": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+        "id": "c32befa4-269c-5647-b329-07f39804d3ab",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "execute / tech",
+        "type": "chain",
+        "parent": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+        "id": "3a79f620-3346-52f5-b9ac-c118a5c6200f",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "execute / tech",
+        "type": "chain",
+        "parent": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+        "id": "90d066e1-c0a2-5f45-9a5c-e74849ef36cc",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "researcher / researcher",
+        "type": "chain",
+        "parent": "01a2be3e-c44b-7448-a6da-6cddbe434cdf",
+        "id": "be187009-f409-5e06-9762-0bafdcd90b7e",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "refine": {
+    "trace_id": "01a2be3e-da39-7278-9821-09bdae7a1c13",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-da39-7278-9821-09bdae7a1c13?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "refine · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-da39-7278-9821-09bdae7a1c13",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-da39-7278-9821-09bdae7a1c13",
+        "id": "0a411335-eee1-5ecc-999a-f7945d63f10a",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "researcher / researcher",
+        "type": "chain",
+        "parent": "01a2be3e-da39-7278-9821-09bdae7a1c13",
+        "id": "4ee6344b-5dee-500c-8a35-2b21e014c041",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "ios": {
+    "trace_id": "01a2be3e-e65f-7036-b8f6-f07d6d598d7c",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-e65f-7036-b8f6-f07d6d598d7c?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "ios · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-e65f-7036-b8f6-f07d6d598d7c",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-e65f-7036-b8f6-f07d6d598d7c",
+        "id": "b557a231-c617-59d4-a3a0-d272b15cd414",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "tech / tech",
+        "type": "chain",
+        "parent": "01a2be3e-e65f-7036-b8f6-f07d6d598d7c",
+        "id": "d6e8f13b-368c-5191-9c75-ec1ac27c425d",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "execute / tech",
+        "type": "chain",
+        "parent": "01a2be3e-e65f-7036-b8f6-f07d6d598d7c",
+        "id": "06e4d8ed-3078-544a-967a-ed9a0ecd3a84",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "hitl-approve": {
+    "trace_id": "01a2be3e-f583-7201-9d74-86912855fb18",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-f583-7201-9d74-86912855fb18?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "hitl-approve · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-f583-7201-9d74-86912855fb18",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-f583-7201-9d74-86912855fb18",
+        "id": "b4a74e4d-3e4a-5629-a3d3-949a5d550ae7",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "billing / billing",
+        "type": "chain",
+        "parent": "01a2be3e-f583-7201-9d74-86912855fb18",
+        "id": "25a1ed4d-7f73-50ef-8787-ab77d4ee65ce",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "resume-hitl-approve": {
+    "trace_id": "01a2be3f-0dde-7366-9de9-bacdecaeb419",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3f-0dde-7366-9de9-bacdecaeb419?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "resume-hitl-approve · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3f-0dde-7366-9de9-bacdecaeb419",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "approval_gate / billing",
+        "type": "chain",
+        "parent": "01a2be3f-0dde-7366-9de9-bacdecaeb419",
+        "id": "482a23b0-1cee-5fcd-9bb3-7c30d4df2865",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "hitl-reject": {
+    "trace_id": "01a2be3e-f8d8-7090-8015-22ecbac28ae1",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-f8d8-7090-8015-22ecbac28ae1?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "hitl-reject · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-f8d8-7090-8015-22ecbac28ae1",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-f8d8-7090-8015-22ecbac28ae1",
+        "id": "4eaf0c95-f8b5-50e8-a167-b0b479a508ca",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "billing / billing",
+        "type": "chain",
+        "parent": "01a2be3e-f8d8-7090-8015-22ecbac28ae1",
+        "id": "10257884-5dd7-5aae-b2c2-7328880d3c84",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "resume-hitl-reject": {
+    "trace_id": "01a2be3f-12c6-7414-ae45-8899de7e980a",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3f-12c6-7414-ae45-8899de7e980a?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "resume-hitl-reject · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3f-12c6-7414-ae45-8899de7e980a",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "approval_gate / billing",
+        "type": "chain",
+        "parent": "01a2be3f-12c6-7414-ae45-8899de7e980a",
+        "id": "3de33267-9a3a-5423-83b4-920e865569bb",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "hitl-edit": {
+    "trace_id": "01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "hitl-edit · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "supervisor / supervisor",
+        "type": "chain",
+        "parent": "01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db",
+        "id": "6a88cdb5-f6fc-54a7-9637-19522083d5be",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "billing / billing",
+        "type": "chain",
+        "parent": "01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db",
+        "id": "da27863d-0612-5858-81f0-79267dc04d6b",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "resume-hitl-edit": {
+    "trace_id": "01a2be3f-12cd-75c2-9be3-3bad5c91792b",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3f-12cd-75c2-9be3-3bad5c91792b?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "resume-hitl-edit · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3f-12cd-75c2-9be3-3bad5c91792b",
+        "tokens": 0,
+        "error": false
+      },
+      {
+        "name": "approval_gate / billing",
+        "type": "chain",
+        "parent": "01a2be3f-12cd-75c2-9be3-3bad5c91792b",
+        "id": "2273bd2a-24ba-5909-9fb7-709703591a1c",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "crewai-economics": {
+    "trace_id": "01a2be3f-2457-7035-a5d3-3d0b852d16d6",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3f-2457-7035-a5d3-3d0b852d16d6?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "crewai-economics · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3f-2457-7035-a5d3-3d0b852d16d6",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "crewai-funnel": {
+    "trace_id": "01a2be3f-37cc-746b-8b92-338a9f7f84a6",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3f-37cc-746b-8b92-338a9f7f84a6?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "crewai-funnel · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3f-37cc-746b-8b92-338a9f7f84a6",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  },
+  "crewai-knowledge": {
+    "trace_id": "01a2be3f-542e-7288-9afa-07ef3cbc7dbf",
+    "url": "https://aws.smith.langchain.com/o/0f8bd309-2eb8-4505-961e-bbc6c2107eb8/projects/p/df26db08-14e0-401b-b732-0ffccbb4ec08/r/01a2be3f-542e-7288-9afa-07ef3cbc7dbf?poll=true",
+    "status": "success",
+    "nodes": [
+      {
+        "name": "crewai-knowledge · imported",
+        "type": "chain",
+        "parent": null,
+        "id": "01a2be3f-542e-7288-9afa-07ef3cbc7dbf",
+        "tokens": 0,
+        "error": false
+      }
+    ],
+    "source": "imported from recorded execution"
+  }
+}

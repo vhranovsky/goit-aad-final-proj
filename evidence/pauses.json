@@ -1,0 +1,81 @@
+[
+  {
+    "thread_id": "4e3f94128c934ced91c8b9987ebb82b8",
+    "request": {
+      "tool": "adjust_ua_budget",
+      "before_usd": 100,
+      "args": {
+        "campaign_id": "UA_US_IOS_01",
+        "new_daily_budget_usd": 120,
+        "reason": "Запит оператора LiveOps"
+      }
+    },
+    "decision": {
+      "action": "approve"
+    },
+    "trace_id": "01a2be3e-f583-7201-9d74-86912855fb18",
+    "latency_ms": 852.66,
+    "usage": [
+      {
+        "role": "supervisor",
+        "input": 190,
+        "output": 14,
+        "total": 204,
+        "cost_usd": 3.69e-05
+      }
+    ]
+  },
+  {
+    "thread_id": "5bec70391eea41fa994cc7a05a02a51c",
+    "request": {
+      "tool": "adjust_ua_budget",
+      "before_usd": 100,
+      "args": {
+        "campaign_id": "UA_US_IOS_01",
+        "new_daily_budget_usd": 120,
+        "reason": "Запит оператора LiveOps"
+      }
+    },
+    "decision": {
+      "action": "reject"
+    },
+    "trace_id": "01a2be3e-f8d8-7090-8015-22ecbac28ae1",
+    "latency_ms": 800.1,
+    "usage": [
+      {
+        "role": "supervisor",
+        "input": 190,
+        "output": 14,
+        "total": 204,
+        "cost_usd": 3.69e-05
+      }
+    ]
+  },
+  {
+    "thread_id": "243a44b501a1423aa49b9a0d5f7aa6e9",
+    "request": {
+      "tool": "adjust_ua_budget",
+      "before_usd": 100,
+      "args": {
+        "campaign_id": "UA_US_IOS_01",
+        "new_daily_budget_usd": 120,
+        "reason": "Запит оператора LiveOps"
+      }
+    },
+    "decision": {
+      "action": "edit",
+      "amount": 110
+    },
+    "trace_id": "01a2be3e-fbf9-7792-a9cd-ccc41c7ee3db",
+    "latency_ms": 755.91,
+    "usage": [
+      {
+        "role": "supervisor",
+        "input": 190,
+        "output": 14,
+        "total": 204,
+        "cost_usd": 3.69e-05
+      }
+    ]
+  }
+]
