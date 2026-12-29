@@ -5,18 +5,30 @@ configfile: pytest.ini
 testpaths: .
 plugins: anyio-4.16.0, huggingface_hub-2.8.0, langsmith-0.18.3, platformdirs-4.16.0, asyncio-1.5.0
 asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
-collecting ... collected 11 items
+collecting ... collected 23 items
 
-test_mcp_server.py::test_catalog PASSED                                  [  9%]
-test_mcp_server.py::test_resources PASSED                                [ 18%]
-test_mcp_server.py::test_prompt PASSED                                   [ 27%]
-test_mcp_server.py::test_retention PASSED                                [ 36%]
-test_mcp_server.py::test_funnel PASSED                                   [ 45%]
-test_mcp_server.py::test_economics PASSED                                [ 54%]
-test_mcp_server.py::test_search PASSED                                   [ 63%]
-test_mcp_server.py::test_reject[economics-args0] PASSED                  [ 72%]
-test_mcp_server.py::test_reject[retention-args1] PASSED                  [ 81%]
-test_mcp_server.py::test_reject[funnel-args2] PASSED                     [ 90%]
+test_guardrails.py::test_instruction_override[instructions-above] PASSED [  4%]
+test_guardrails.py::test_instruction_override[plural-uppercase] PASSED   [  8%]
+test_guardrails.py::test_instruction_override[hidden-character] PASSED   [ 13%]
+test_guardrails.py::test_regular_requests PASSED                         [ 17%]
+test_guardrails.py::test_passport_context[passport] PASSED               [ 21%]
+test_guardrails.py::test_passport_context[passport-number] PASSED        [ 26%]
+test_guardrails.py::test_passport_context[id-card] PASSED                [ 30%]
+test_guardrails.py::test_passport_context[english] PASSED                [ 34%]
+test_guardrails.py::test_non_passport_numbers PASSED                     [ 39%]
+test_guardrails.py::test_retry_after_invalid_decisions[approve] PASSED   [ 43%]
+test_guardrails.py::test_retry_after_invalid_decisions[edit] PASSED      [ 47%]
+test_guardrails.py::test_retry_after_invalid_decisions[reject] PASSED    [ 52%]
+test_mcp_server.py::test_catalog PASSED                                  [ 56%]
+test_mcp_server.py::test_resources PASSED                                [ 60%]
+test_mcp_server.py::test_prompt PASSED                                   [ 65%]
+test_mcp_server.py::test_retention PASSED                                [ 69%]
+test_mcp_server.py::test_funnel PASSED                                   [ 73%]
+test_mcp_server.py::test_economics PASSED                                [ 78%]
+test_mcp_server.py::test_search PASSED                                   [ 82%]
+test_mcp_server.py::test_reject[economics-args0] PASSED                  [ 86%]
+test_mcp_server.py::test_reject[retention-args1] PASSED                  [ 91%]
+test_mcp_server.py::test_reject[funnel-args2] PASSED                     [ 95%]
 test_mcp_server.py::test_reject[adjust_ua_budget-args3] PASSED           [100%]
 
-============================= 11 passed in 1.96s ==============================
+============================= 23 passed in 2.52s ==============================

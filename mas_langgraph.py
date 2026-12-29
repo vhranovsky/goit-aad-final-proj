@@ -140,18 +140,27 @@ class V_LiveOps:
         return {"results": [self.model.summarize("general", q, data)]}, data, END
 
     def approval_gate(self, state, tools):
-        # До interrupt немає запису чи виклику ризикового інструмента.
-        args = state["pending"].copy()
-        decision = interrupt({"tool": RISK, "before_usd": 100, "args": args})
-        if decision == {"action": "reject"}:
-            result = "Відхилено. Бюджет без змін."
-        else:
-            if isinstance(decision, dict) and decision.get("action") == "edit" and set(decision) == {"action", "amount"}:
+        # LangGraph відтворює попередні рішення під час resume. До перевірки не викликаємо MCP.
+        request = {"tool": RISK, "before_usd": 100, "args": state["pending"].copy()}
+        while True:
+            decision = interrupt(request)
+            if decision == {"action": "reject"}:
+                result = "Відхилено. Бюджет без змін."
+                break
+            args = state["pending"].copy()
+            if decision != {"action": "approve"}:
+                if not (isinstance(decision, dict) and decision.get("action") == "edit"
+                        and set(decision) == {"action", "amount"}):
+                    request = {**request, "error": "Оберіть approve, reject або edit з полем amount."}
+                    continue
                 args["new_daily_budget_usd"] = decision["amount"]
-            elif decision != {"action": "approve"}:
-                raise ValueError("невідоме рішення")
-            approval = V_AdjustBudgetInput.model_validate(args, strict=True)
+            try:
+                approval = V_AdjustBudgetInput.model_validate(args, strict=True)
+            except ValidationError:
+                request = {**request, "error": "Вкажіть цілу суму від 10 до 130 USD."}
+                continue
             result = self.invoke_tool("billing", RISK, args, tools, approval)
+            break
         return {"results": [result], "pending": None}, result, END
 
     @staticmethod
@@ -180,7 +189,8 @@ class V_LiveOps:
         config = self.config(thread)
         if self.graph.get_state(config).next != ("approval_gate",):
             raise ValueError("Немає очікуваного погодження")
-        return self.graph.invoke(Command(resume=decision), config)
+        # Для Command значення None означає відсутність рішення.
+        return self.graph.invoke(Command(resume=decision if decision is not None else {"action": None}), config)
 
 
 @contextmanager
